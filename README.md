@@ -2,7 +2,7 @@
 
 A quiet reading edition of the *Dàodéjīng* of Lăozǐ — eighty-one chapters, set for the screen.
 
-**[Read →](https://YOUR-USERNAME.github.io/YOUR-REPO/)**
+**[Read →](https://alcirion.github.io/daodejing/)**
 
 ---
 
@@ -10,7 +10,7 @@ A quiet reading edition of the *Dàodéjīng* of Lăozǐ — eighty-one chapters
 
 A single-page, dependency-light edition of the *Dàodéjīng* built for reading rather than browsing. No menus, no sidebars, no scroll-jacking. A verse column, a thread of eighty-one ticks at the right edge, and a cinnabar mark for where you are.
 
-The design takes Chapter 11 as its brief:
+The design takes chapter 11 as its brief:
 
 > *Thirty spokes meeting at one hub:  
 > just its emptiness renders the chariot's usefulness.*
