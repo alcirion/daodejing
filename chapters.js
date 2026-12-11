@@ -1,12 +1,10 @@
-/* chapters.js — the text.
-   Chapters 1–28 are transcribed from the supplied translation.
-   Chapters 29–81 are not yet set: add them here and the index,
-   the thread, the pager and the progress bar pick them up
-   automatically. Chapter 28 is partial in the source. */
+/* chapters.js — the text
+   A personal translation by the edition's author.
+   Chapters 1–31 complete; 32 partial; 33–81 await translation. */
 
 window.DDJ = {
 
-  partial: [28],
+  partial: [32],
 
   chapters: {
 
@@ -18,8 +16,7 @@ window.DDJ = {
       "Nameless is the origin of all under Heaven.",
       "Named is the mother of myriads of beings.",
       "How forever without desire.",
-      "Accordingly,",
-      "contemplating its subtlety constantly with desire,",
+      "Accordingly, contemplating its subtlety constantly with desire,",
       "is contemplating only its surface.",
       "These two,",
       "created together,",
@@ -33,7 +30,7 @@ window.DDJ = {
       "Under Heaven,",
       "all know beauty's actions as beautiful,",
       "then know ugliness too;",
-      "all know good actions as virtue,",
+      "all know good actions as goodness,",
       "then know the not good too.",
       "Thus, being and non-being create each other,",
       "difficult and easy complete each other,",
@@ -41,8 +38,7 @@ window.DDJ = {
       "high and low reach each other,",
       "tones and sounds harmonize each other,",
       "before and after follow each other.",
-      "Therefore,",
-      "wise men handle affairs with non-action,",
+      "Therefore, wise men handle affairs with non-action,",
       "and practice wordless teaching.",
       "Myriads of beings evolve there, yet not rejecting them.",
       "Emerge, yet not imposing on them,",
@@ -59,14 +55,14 @@ window.DDJ = {
       "makes people not to steal.",
       "Not displaying what can be desired,",
       "makes people's hearts and minds not to get confused.",
-      "Therefore, the guidance of wise men,",
+      "Therefore the guidance of wise men,",
       "empties their desire,",
       "fills their hearts,",
       "dampens their ambition,",
       "to strengthen their spirit.",
       "Constantly keeping people without artifice and without desire,",
       "keeping those with knowledge not daring too to act.",
-      "To act with non-action: thus, nothing undone."
+      "To act with non-action: thus nothing undone."
     ],
 
     4: [
@@ -85,18 +81,18 @@ window.DDJ = {
 
     5: [
       "Under Heaven is not benevolent,",
-      "for the myriads of beings are sacrificial straw-dogs.",
+      "for the myriads of beings are sacrificial straw dogs.",
       "Wise men are not benevolent,",
-      "for the hundred families are sacrificial straw-dogs.",
+      "for the hundred families are sacrificial straw dogs.",
       "The space between Heaven and Earth, is it not like a bellows?",
       "Empty, yet not exhausted,",
       "in motion, yet all the more productive.",
-      "Excessive words lead to exhaustion,",
-      "unlike keeping to the middle."
+      "Excessive words lead often to exhaustion,",
+      "not like keeping to the middle."
     ],
 
     6: [
-      "The spirit of the valley is eternal.",
+      "The spirit of the valley is immortal.",
       "It is called the mysterious female.",
       "This mysterious female's gateway,",
       "is called the root of all under Heaven.",
@@ -112,19 +108,19 @@ window.DDJ = {
       "can be constant, moreover enduring,",
       "since they do not exist for themselves,",
       "they can eternally exist.",
-      "Therefore, wise men put their selves later, yet are first.",
+      "Therefore wise men put their selves later, yet are first.",
       "Relinquishing their selves and preserving themselves.",
       "Is this not due to their lack of personal interest?",
-      "Thus, they can accomplish their personal interest."
+      "Thus they can accomplish their personal interest."
     ],
 
     8: [
-      "The highest virtue is like water.",
-      "Water, the virtue that benefits the myriads of beings,",
+      "The highest goodness is like water.",
+      "Water, the goodness that benefits the myriads of beings,",
       "and yet without arguing,",
       "dwelling in many people's loathed locations,",
       "how close to the Way.",
-      "Dwelling in good ground,",
+      "Dwelling good ground,",
       "sincere good depth,",
       "bestowing good munificence,",
       "speaking good messages,",
@@ -136,9 +132,12 @@ window.DDJ = {
     ],
 
     9: [
-      "Having a vessel and overfilling it, is not as good as stopping.",
-      "Polishing and sharpening is not able to protect for long.",
-      "Gold- and jade-filled halls, no-one is able to guard them; wealthy and noble, yet haughty,",
+      "Having a vessel and overfilling it,",
+      "is not as good as stopping;",
+      "polishing and sharpening is not able to protect for long;",
+      "gold- and jade-filled halls,",
+      "no one is able to guard them;",
+      "wealthy and noble, yet haughty,",
       "brings upon himself his own calamity.",
       "Once the work is completed,",
       "one withdraws,",
@@ -148,9 +147,9 @@ window.DDJ = {
     10: [
       "Keeping the body and spirit embracing oneness,",
       "can you do it without splitting?",
-      "Focusing on the spiritual energy and yielding,",
+      "Focusing on the vital energy and achieving suppleness,",
       "can you do it like a newborn?",
-      "Washing off and discarding the obscured view,",
+      "Washing away and cutting off the obscured view,",
       "can you do it without blemish?",
       "Loving the people to govern the country,",
       "can you do it without artifice?",
@@ -167,42 +166,44 @@ window.DDJ = {
     ],
 
     11: [
-      "Thirty spokes meeting at one hub:",
+      "Thirty spokes meeting in one hub:",
       "just its emptiness renders the chariot's usefulness.",
-      "Mixing clay and water to create a vessel,",
+      "Mixing clay and water to make a vessel,",
       "just its emptiness renders the vessel's usefulness.",
-      "Carving doors and windows thus creating a living space,",
+      "Carving doors and windows thus forming a living space,",
       "just its emptiness renders the living space's usefulness.",
-      "Therefore,",
-      "that which exists, accordingly, creates property,",
-      "emptiness, accordingly, creates usefulness."
+      "Therefore that which exists, accordingly,",
+      "creates property,",
+      "emptiness, accordingly,",
+      "creates usefulness."
     ],
 
     12: [
-      "Too many colors turn peoples' eyes blind,",
-      "too many tones turn peoples' ears deaf,",
-      "too many flavors turn peoples' palate jaded.",
+      "Too many colors turn people's eyes blind,",
+      "too many tones turn people's ears deaf,",
+      "too many flavors turn people's palate jaded.",
       "To run, to hasten, to chase, to pursue,",
-      "turns peoples' hearts wild.",
+      "turns people's hearts wild.",
       "Hard to obtain goods hinder the people's journey.",
-      "Therefore, wise men care for what is needed,",
+      "Therefore wise men care for what is needed,",
       "not for the superficial;",
-      "therefore, leaving that and choosing this!"
+      "therefore leaving that and choosing this!"
     ],
 
     13: [
       "Favor and disgrace are equally worrisome,",
-      "high rank is a large affliction, like caring about the self.",
+      "high rank is a large affliction, like the self.",
       "What means \"Favor and disgrace are equally worrisome\"?",
-      "Favor is unbecoming. Obtaining it is a worry, losing it is a worry.",
+      "Favor is unbecoming.",
+      "Obtaining it is a worry, losing it is a worry.",
       "This means \"Favor and disgrace are equally worrisome.\"",
-      "What means \"High rank is a large affliction, like caring about the self\"?",
+      "What means \"High rank is a large affliction, like the self\"?",
       "We have large afflictions therefore due to this, when we have a self.",
       "Achieving without self, what calamities would we have?",
       "Therefore,",
-      "nobly living to act under Heaven,",
-      "well able accordingly to be granted all under Heaven.",
-      "Praising life to act under Heaven,",
+      "nobly using life to act under Heaven,",
+      "well able accordingly to be given all under Heaven.",
+      "Cherishing life to act under Heaven,",
       "well able accordingly to be entrusted with all under Heaven."
     ],
 
@@ -222,12 +223,9 @@ window.DDJ = {
       "This means,",
       "its shape is shapeless,",
       "non-being its manifestation,",
-      "this means:",
-      "undifferentiated and indistinct.",
-      "Approaching it,",
-      "not seeing its beginning,",
-      "following it,",
-      "not seeing its end.",
+      "this means: undifferentiated and indistinct.",
+      "Approaching it, not seeing its beginning,",
+      "following it, not seeing its end.",
       "Holding on to the ancestors' Way:",
       "thus regulating the occurrences of the present.",
       "Able to understand the ancestors' origin,",
@@ -255,7 +253,7 @@ window.DDJ = {
       "Reaching utmost emptiness,",
       "holding on to genuine stillness.",
       "Myriads of beings growing together,",
-      "how I watch their return.",
+      "how I observe their return.",
       "Heaven's creatures: diverse and varied,",
       "all of them to return home, to their roots.",
       "Returning to roots means serenity,",
@@ -275,23 +273,17 @@ window.DDJ = {
     ],
 
     17: [
-      "The highest ruler atop:",
-      "the people merely aware of his existence.",
-      "The next below:",
-      "close to and also praising him;",
-      "the next below:",
-      "fearing him;",
-      "the next below:",
-      "despising him.",
+      "The highest ruler atop: the people merely aware of his existence!",
+      "The next below: close to and also praising him;",
+      "the next below: fearing him;",
+      "the next below: despising him.",
       "Trust not enough, then not enough trust is reciprocated.",
-      "Thoughtful, their precious words:",
-      "tasks accomplished, affairs settled, the hundred families all say,",
-      "\"We did it by ourselves!\""
+      "Thoughtful, their precious words: tasks accomplished, affairs settled, the hundred families all say, \"We did it by ourselves!\""
     ],
 
     18: [
       "The great Way abandoned,",
-      "benevolence and righteousness arise,",
+      "benevolence and righteousness arise;",
       "artifice and sophistry arise,",
       "there is great hypocrisy.",
       "The six blood relatives not in harmony,",
@@ -311,7 +303,7 @@ window.DDJ = {
       "discard lust for profit,",
       "and thieves and robbers will not exist.",
       "These three abolishments, to act effectively, will not suffice in writing,",
-      "therefore, let them have these teachings in addition:",
+      "therefore let them have these teachings in addition:",
       "appear plain,",
       "embrace naturalness,",
       "reduce selfishness,",
@@ -329,7 +321,7 @@ window.DDJ = {
       "Many people excited and delighted,",
       "as if reveling in great sacrificial feasts,",
       "as if in spring-time ascending viewing terraces.",
-      "I, alone and quiet, ah! such that not yet with an omen.",
+      "I alone and quiet, ah! such that not yet with an omen.",
       "Like an infant child, not yet laughing;",
       "worn and weary, alas, like with no place to return.",
       "Many people have all in abundance,",
@@ -349,10 +341,11 @@ window.DDJ = {
 
     21: [
       "The highest virtue's countenance,",
-      "shall follow only the Way.",
-      "The Way's actions:",
+      "will follow only the Way.",
+      "The Way's actions,",
       "like an entity,",
-      "only elusive, only indistinct.",
+      "only elusive,",
+      "only indistinct.",
       "Elusive, alas, indistinct, alas:",
       "in it there are images.",
       "Elusive, alas, indistinct, alas:",
@@ -361,20 +354,21 @@ window.DDJ = {
       "in it there are essences;",
       "its essences very real,",
       "in it there is truthfulness.",
-      "From antiquity to the present time its name has not vanished,",
+      "From antiquity to the present time,",
+      "its name has not vanished,",
       "because in it one discerns the primordial beginning of all beings.",
       "How do I know so, this feature of all beings' beginning, alas?",
-      "This way."
+      "For this reason."
     ],
 
     22: [
-      "Partial, then complete;",
-      "crooked, then straight;",
-      "empty, then filled;",
-      "old, then new;",
-      "little, then having it;",
+      "Partial, then complete,",
+      "crooked, then straight,",
+      "empty, then filled,",
+      "old, then new,",
+      "little, then having it,",
       "too much, then confused.",
-      "Therefore, wise men embrace oneness,",
+      "Therefore wise men embrace oneness,",
       "acting under Heaven as standards:",
       "not self-regarding, how enlightened;",
       "not self-righteous, how bright;",
@@ -383,16 +377,20 @@ window.DDJ = {
       "because just for not arguing, therefore no-one under Heaven able to argue with them.",
       "It was said in ancient times \"Partial, then complete.\"",
       "How could these be empty words, alas?",
-      "For truly, completion, and then return."
+      "For truly, completion,",
+      "and then return."
     ],
 
     23: [
-      "Few words, naturally so.",
-      "For stormy winds do not last all morning, and sudden showers do not last all day.",
-      "What causes these things? Heaven and Earth.",
+      "Few words,",
+      "naturally so.",
+      "For stormy winds do not last all morning,",
+      "and sudden showers do not last all day.",
+      "What causes these things?",
+      "Heaven and Earth.",
       "Even Heaven and Earth's phenomena do not last long,",
       "how much more so with men?",
-      "Therefore, handling affairs to:",
+      "Therefore handling affairs to:",
       "the Way, to those conforming to the Way;",
       "virtue, to those conforming to virtue;",
       "loss, to those conforming to loss.",
@@ -428,7 +426,7 @@ window.DDJ = {
       "able, accordingly, to act under Heaven as the primal Mother.",
       "I do not know its name,",
       "call it the Way;",
-      "forced to give it a name, call it great.",
+      "compelled to give it a name, call it great.",
       "Great means passing,",
       "passing means far-off,",
       "far-off means to turn over.",
@@ -448,7 +446,8 @@ window.DDJ = {
     26: [
       "Heaviness acts as a root for the light,",
       "stillness acts as restlessness's master.",
-      "Therefore, wise men travel all day, not distancing themselves from their cart's heaviness.",
+      "Therefore wise men travel all day,",
+      "not distancing themselves from their cart's heaviness.",
       "Although possessing worthy prospects,",
       "they remain serene,",
       "transcending them thus.",
@@ -464,11 +463,12 @@ window.DDJ = {
       "Good calculators without counting-tablets.",
       "Good gatekeepers without bars and bolts, yet unable to be opened.",
       "Good binders without ropes and knots, yet unable to be loosened.",
-      "Therefore, wise men are always good at rescuing people; thus without abandoning people.",
-      "Always good at saving beings;",
+      "Therefore wise men are always good at rescuing people,",
+      "thus without abandoning people.",
+      "Always good at saving beings,",
       "thus without abandoning beings.",
       "This means inherited enlightenment.",
-      "Therefore, wise men instruct the unwise men.",
+      "Therefore wise men instruct the unwise men.",
       "Unwise men are wise men's challenges.",
       "Not valuing their teacher,",
       "not loving their challenge,",
@@ -477,15 +477,104 @@ window.DDJ = {
     ],
 
     28: [
-      "Know your maleness, keep your femaleness,",
+      "Know your maleness,",
+      "keep your femaleness,",
       "becoming a stream under Heaven.",
       "Becoming a stream under Heaven,",
-      "constant virtue, enduring, returning home to the state of a newborn.",
-      "Know your lightness, keep your darkness,",
+      "constant virtue, enduring,",
+      "returning home to the state of a newborn.",
+      "Know your lightness,",
+      "keep your darkness,",
       "becoming a standard under Heaven;",
-      "becoming a standard under Heaven, constant virtue not failing,",
+      "becoming a standard under Heaven,",
+      "constant virtue not failing,",
       "returning home to limitlessness.",
-      "Know your honor, guard from disgrace,"
+      "Know your honor,",
+      "guard from disgrace,",
+      "becoming a valley under Heaven;",
+      "becoming a valley under Heaven;",
+      "constant virtue, so ample,",
+      "returning home to naturalness.",
+      "Naturalness distributed then becoming a carving tool;",
+      "wise men using it, serving as officials and elders,",
+      "how great carvings without splints."
+    ],
+
+    29: [
+      "Should you wish to grasp under Heaven and act on it?",
+      "I see it eventually not succeeding.",
+      "Under Heaven,",
+      "a spiritual vessel,",
+      "not possible to act on!",
+      "Acting ones destroy it,",
+      "grasping ones lose it.",
+      "Therefore beings:",
+      "some advance, others follow,",
+      "some sniffle, others blow,",
+      "some vigorous, others weak,",
+      "some destroy, others get destroyed.",
+      "Therefore,",
+      "wise men avoid excesses,",
+      "avoid exaggerations,",
+      "avoid extremes."
+    ],
+
+    30: [
+      "Using the Way to assist people,",
+      "rulers do not use armies to attack under Heaven:",
+      "their interest is to urge the return.",
+      "Armies' encampments, brambles grow there:",
+      "in the aftermath of great wars, famine years are certain to ensue.",
+      "Good ones achieve their purpose, and then stop,",
+      "not daring to seize by force.",
+      "Achieving their purpose, and yet not proud,",
+      "achieving their purpose, and yet not boasting,",
+      "achieving their purpose, and yet not arrogant,",
+      "achieving their goals indefatigably,",
+      "achieving their goals, yet doing it without force.",
+      "Things that are hard then age not according to the Way:",
+      "not according to the Way, premature end!"
+    ],
+
+    31: [
+      "Even the finest weapons are not auspicious tools,",
+      "beings so loathe them;",
+      "why followers of the Way do not use them.",
+      "Rulers, in ordinary life, value the left,",
+      "using weapons, they value the right.",
+      "Weapons are not auspicious tools, not chief rulers' tools;",
+      "when not obtaining an end and using them:",
+      "peace and restraint are best.",
+      "To win, and yet not joyful,",
+      "but joyful were that pleasant to kill people.",
+      "For joy in killing people,",
+      "unable therefore to accomplish the purpose under Heaven.",
+      "Auspicious affairs value the left,",
+      "inauspicious affairs value the right.",
+      "Assistant commanders stand on the left,",
+      "high commanders stand on the right.",
+      "It speaks so how to place them, thus, at funeral rites!",
+      "To kill people, multitudes,",
+      "with grief and sorrow beweep them;",
+      "victorious battles,",
+      "like placing them at funeral rites!"
+    ],
+
+    32: [
+      "The Way,",
+      "eternal,",
+      "nameless.",
+      "Naturalness although plain,",
+      "under Heaven nobody can see it in service too.",
+      "Princes and rulers,",
+      "if able to keep to this,",
+      "the myriads of beings would naturally yield!",
+      "Heaven and Earth,",
+      "mutually joined,",
+      "bestowing sweet dew,",
+      "people, none of them to be ordered,",
+      "yet in natural harmony.",
+      "Start regulations,"
     ]
 
   }
