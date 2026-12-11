@@ -1,0 +1,492 @@
+/* chapters.js — the text.
+   Chapters 1–28 are transcribed from the supplied translation.
+   Chapters 29–81 are not yet set: add them here and the index,
+   the thread, the pager and the progress bar pick them up
+   automatically. Chapter 28 is partial in the source. */
+
+window.DDJ = {
+
+  partial: [28],
+
+  chapters: {
+
+    1: [
+      "A Way that can be defined,",
+      "is not the eternal Way.",
+      "Names that can be named,",
+      "are not the eternal names.",
+      "Nameless is the origin of all under Heaven.",
+      "Named is the mother of myriads of beings.",
+      "How forever without desire.",
+      "Accordingly,",
+      "contemplating its subtlety constantly with desire,",
+      "is contemplating only its surface.",
+      "These two,",
+      "created together,",
+      "yet differently named.",
+      "Call them both mysterious.",
+      "Mystery of mysteries,",
+      "the gateway to many subtleties."
+    ],
+
+    2: [
+      "Under Heaven,",
+      "all know beauty's actions as beautiful,",
+      "then know ugliness too;",
+      "all know good actions as virtue,",
+      "then know the not good too.",
+      "Thus, being and non-being create each other,",
+      "difficult and easy complete each other,",
+      "long and short measure each other,",
+      "high and low reach each other,",
+      "tones and sounds harmonize each other,",
+      "before and after follow each other.",
+      "Therefore,",
+      "wise men handle affairs with non-action,",
+      "and practice wordless teaching.",
+      "Myriads of beings evolve there, yet not rejecting them.",
+      "Emerge, yet not imposing on them,",
+      "act, yet not depending on it,",
+      "accomplish tasks, yet not dwelling there.",
+      "For only by not dwelling,",
+      "therefore not leaving."
+    ],
+
+    3: [
+      "Not exalting the talented ones,",
+      "makes people not to compete.",
+      "Not valuing hard to obtain goods,",
+      "makes people not to steal.",
+      "Not displaying what can be desired,",
+      "makes people's hearts and minds not to get confused.",
+      "Therefore, the guidance of wise men,",
+      "empties their desire,",
+      "fills their hearts,",
+      "dampens their ambition,",
+      "to strengthen their spirit.",
+      "Constantly keeping people without artifice and without desire,",
+      "keeping those with knowledge not daring too to act.",
+      "To act with non-action: thus, nothing undone."
+    ],
+
+    4: [
+      "The Way, flowing,",
+      "yet its use likely not full.",
+      "Deep, alas,",
+      "like the myriads of beings' purpose.",
+      "Blunt their blade,",
+      "to untangle their confusion,",
+      "soften their luster,",
+      "together with their dust.",
+      "Hidden, alas, it seems to exist as a mere possibility.",
+      "I do not know whose child it is,",
+      "seemingly Heaven's predecessor."
+    ],
+
+    5: [
+      "Under Heaven is not benevolent,",
+      "for the myriads of beings are sacrificial straw-dogs.",
+      "Wise men are not benevolent,",
+      "for the hundred families are sacrificial straw-dogs.",
+      "The space between Heaven and Earth, is it not like a bellows?",
+      "Empty, yet not exhausted,",
+      "in motion, yet all the more productive.",
+      "Excessive words lead to exhaustion,",
+      "unlike keeping to the middle."
+    ],
+
+    6: [
+      "The spirit of the valley is eternal.",
+      "It is called the mysterious female.",
+      "This mysterious female's gateway,",
+      "is called the root of all under Heaven.",
+      "Incessant,",
+      "as if existing,",
+      "its use is inexhaustible."
+    ],
+
+    7: [
+      "Heaven is constant,",
+      "Earth is enduring.",
+      "Heaven and Earth, therefore,",
+      "can be constant, moreover enduring,",
+      "since they do not exist for themselves,",
+      "they can eternally exist.",
+      "Therefore, wise men put their selves later, yet are first.",
+      "Relinquishing their selves and preserving themselves.",
+      "Is this not due to their lack of personal interest?",
+      "Thus, they can accomplish their personal interest."
+    ],
+
+    8: [
+      "The highest virtue is like water.",
+      "Water, the virtue that benefits the myriads of beings,",
+      "and yet without arguing,",
+      "dwelling in many people's loathed locations,",
+      "how close to the Way.",
+      "Dwelling in good ground,",
+      "sincere good depth,",
+      "bestowing good munificence,",
+      "speaking good messages,",
+      "correct good rule,",
+      "affairs with good ability,",
+      "moving with good timing.",
+      "Only for not arguing,",
+      "why faultless."
+    ],
+
+    9: [
+      "Having a vessel and overfilling it, is not as good as stopping.",
+      "Polishing and sharpening is not able to protect for long.",
+      "Gold- and jade-filled halls, no-one is able to guard them; wealthy and noble, yet haughty,",
+      "brings upon himself his own calamity.",
+      "Once the work is completed,",
+      "one withdraws,",
+      "this is the Heaven's Way."
+    ],
+
+    10: [
+      "Keeping the body and spirit embracing oneness,",
+      "can you do it without splitting?",
+      "Focusing on the spiritual energy and yielding,",
+      "can you do it like a newborn?",
+      "Washing off and discarding the obscured view,",
+      "can you do it without blemish?",
+      "Loving the people to govern the country,",
+      "can you do it without artifice?",
+      "Heaven's gates opening and closing,",
+      "can you act like the female?",
+      "Bright enlightenment reaching the four directions,",
+      "can you do it without artifice?",
+      "Creating it,",
+      "nourishing it,",
+      "creating, yet not possessing,",
+      "acting, yet not depending on it,",
+      "developing, yet not imposing,",
+      "this is called mysterious virtue."
+    ],
+
+    11: [
+      "Thirty spokes meeting at one hub:",
+      "just its emptiness renders the chariot's usefulness.",
+      "Mixing clay and water to create a vessel,",
+      "just its emptiness renders the vessel's usefulness.",
+      "Carving doors and windows thus creating a living space,",
+      "just its emptiness renders the living space's usefulness.",
+      "Therefore,",
+      "that which exists, accordingly, creates property,",
+      "emptiness, accordingly, creates usefulness."
+    ],
+
+    12: [
+      "Too many colors turn peoples' eyes blind,",
+      "too many tones turn peoples' ears deaf,",
+      "too many flavors turn peoples' palate jaded.",
+      "To run, to hasten, to chase, to pursue,",
+      "turns peoples' hearts wild.",
+      "Hard to obtain goods hinder the people's journey.",
+      "Therefore, wise men care for what is needed,",
+      "not for the superficial;",
+      "therefore, leaving that and choosing this!"
+    ],
+
+    13: [
+      "Favor and disgrace are equally worrisome,",
+      "high rank is a large affliction, like caring about the self.",
+      "What means \"Favor and disgrace are equally worrisome\"?",
+      "Favor is unbecoming. Obtaining it is a worry, losing it is a worry.",
+      "This means \"Favor and disgrace are equally worrisome.\"",
+      "What means \"High rank is a large affliction, like caring about the self\"?",
+      "We have large afflictions therefore due to this, when we have a self.",
+      "Achieving without self, what calamities would we have?",
+      "Therefore,",
+      "nobly living to act under Heaven,",
+      "well able accordingly to be granted all under Heaven.",
+      "Praising life to act under Heaven,",
+      "well able accordingly to be entrusted with all under Heaven."
+    ],
+
+    14: [
+      "Looking at it, not seeing it:",
+      "it is called plain;",
+      "listening to it, not hearing it:",
+      "it is called empty;",
+      "reaching for it, not grasping it:",
+      "it is called intangible.",
+      "These three things cannot be further perceived,",
+      "thus, merging to become oneness:",
+      "its height not bright,",
+      "its depth not dark,",
+      "boundless and nameless,",
+      "returning home to non-being.",
+      "This means,",
+      "its shape is shapeless,",
+      "non-being its manifestation,",
+      "this means:",
+      "undifferentiated and indistinct.",
+      "Approaching it,",
+      "not seeing its beginning,",
+      "following it,",
+      "not seeing its end.",
+      "Holding on to the ancestors' Way:",
+      "thus regulating the occurrences of the present.",
+      "Able to understand the ancestors' origin,",
+      "this is called treading the Way."
+    ],
+
+    15: [
+      "In ancient times the virtuous masters were subtle, recondite, and mysteriously perceptive, a depth impossible to comprehend.",
+      "For just being impossible to comprehend,",
+      "therefore necessarily rendering their appearance.",
+      "Circumspect, like in winter fording a river;",
+      "cautious, like apprehensive of neighbors in all four directions;",
+      "restrained, acting like guests;",
+      "dissolving, acting like melting ice;",
+      "genuine, acting with naturalness;",
+      "open, like valleys;",
+      "opaque, like muddy waters.",
+      "Who can make the muddy clear by silence's guardedness?",
+      "Who can create calmness by enduring movement's wariness?",
+      "To preserve such Way those followers did not desire abundance;",
+      "for only without abundance can one thus continuously accomplish."
+    ],
+
+    16: [
+      "Reaching utmost emptiness,",
+      "holding on to genuine stillness.",
+      "Myriads of beings growing together,",
+      "how I watch their return.",
+      "Heaven's creatures: diverse and varied,",
+      "all of them to return home, to their roots.",
+      "Returning to roots means serenity,",
+      "it means returning to destiny;",
+      "returning to destiny means eternity,",
+      "understanding eternity means enlightenment.",
+      "Not understanding eternity:",
+      "recklessly bringing on misery.",
+      "Understanding eternity,",
+      "permissive,",
+      "permissive, therefore just,",
+      "just, therefore kingly,",
+      "kingly, therefore Heaven,",
+      "Heaven, therefore the Way.",
+      "The Way, therefore longevity:",
+      "the death of the body, harmless."
+    ],
+
+    17: [
+      "The highest ruler atop:",
+      "the people merely aware of his existence.",
+      "The next below:",
+      "close to and also praising him;",
+      "the next below:",
+      "fearing him;",
+      "the next below:",
+      "despising him.",
+      "Trust not enough, then not enough trust is reciprocated.",
+      "Thoughtful, their precious words:",
+      "tasks accomplished, affairs settled, the hundred families all say,",
+      "\"We did it by ourselves!\""
+    ],
+
+    18: [
+      "The great Way abandoned,",
+      "benevolence and righteousness arise,",
+      "artifice and sophistry arise,",
+      "there is great hypocrisy.",
+      "The six blood relatives not in harmony,",
+      "filial piety and parental benevolence arise;",
+      "the country and people in confusion and chaos,",
+      "zealous officials arise."
+    ],
+
+    19: [
+      "Abandon sanctimony,",
+      "discard cleverness,",
+      "and the people will benefit a hundred-fold;",
+      "abandon benevolence,",
+      "discard righteousness,",
+      "and they will return to filial piety and parental benevolence;",
+      "abandon craftiness,",
+      "discard lust for profit,",
+      "and thieves and robbers will not exist.",
+      "These three abolishments, to act effectively, will not suffice in writing,",
+      "therefore, let them have these teachings in addition:",
+      "appear plain,",
+      "embrace naturalness,",
+      "reduce selfishness,",
+      "and decrease desire!",
+      "Abandon scholarship, without worries."
+    ],
+
+    20: [
+      "Approval's difference to flattery,",
+      "mutually apart. How much?",
+      "Good's difference to evil,",
+      "mutually apart. How similar?",
+      "When people have something to fear, they are unable not to fear.",
+      "Barrenness ah! that is yet not to end, alas!",
+      "Many people excited and delighted,",
+      "as if reveling in great sacrificial feasts,",
+      "as if in spring-time ascending viewing terraces.",
+      "I, alone and quiet, ah! such that not yet with an omen.",
+      "Like an infant child, not yet laughing;",
+      "worn and weary, alas, like with no place to return.",
+      "Many people have all in abundance,",
+      "yet only I seem left behind.",
+      "I, a simpleton's heart too, alas, dulled, ah!",
+      "Common people: bright and clear.",
+      "Only I, dim and darkened.",
+      "Common people: alert and discerning.",
+      "Only I, sad and sorry.",
+      "Billowing, ah! like the sea.",
+      "Drifting, ah! like amiss a destination.",
+      "Many people have all clear plans,",
+      "yet I alone, obstinate as a simpleton.",
+      "I alone, different from the others:",
+      "cherishing the nursing Mother."
+    ],
+
+    21: [
+      "The highest virtue's countenance,",
+      "shall follow only the Way.",
+      "The Way's actions:",
+      "like an entity,",
+      "only elusive, only indistinct.",
+      "Elusive, alas, indistinct, alas:",
+      "in it there are images.",
+      "Elusive, alas, indistinct, alas:",
+      "in it there are beings.",
+      "Deep, alas, unfathomably, alas:",
+      "in it there are essences;",
+      "its essences very real,",
+      "in it there is truthfulness.",
+      "From antiquity to the present time its name has not vanished,",
+      "because in it one discerns the primordial beginning of all beings.",
+      "How do I know so, this feature of all beings' beginning, alas?",
+      "This way."
+    ],
+
+    22: [
+      "Partial, then complete;",
+      "crooked, then straight;",
+      "empty, then filled;",
+      "old, then new;",
+      "little, then having it;",
+      "too much, then confused.",
+      "Therefore, wise men embrace oneness,",
+      "acting under Heaven as standards:",
+      "not self-regarding, how enlightened;",
+      "not self-righteous, how bright;",
+      "not self-praising, how meritorious service;",
+      "not self-admiring, how enduring;",
+      "because just for not arguing, therefore no-one under Heaven able to argue with them.",
+      "It was said in ancient times \"Partial, then complete.\"",
+      "How could these be empty words, alas?",
+      "For truly, completion, and then return."
+    ],
+
+    23: [
+      "Few words, naturally so.",
+      "For stormy winds do not last all morning, and sudden showers do not last all day.",
+      "What causes these things? Heaven and Earth.",
+      "Even Heaven and Earth's phenomena do not last long,",
+      "how much more so with men?",
+      "Therefore, handling affairs to:",
+      "the Way, to those conforming to the Way;",
+      "virtue, to those conforming to virtue;",
+      "loss, to those conforming to loss.",
+      "Those conforming to the Way:",
+      "the Way also gladly reaching them;",
+      "those conforming to virtue,",
+      "virtue also gladly reaching them;",
+      "those conforming to losing the Way:",
+      "loss also gladly reaching them.",
+      "Trust not fully here, have no trust why."
+    ],
+
+    24: [
+      "Those who tiptoe are unable to stand;",
+      "those who straddle are unable to walk.",
+      "Self-regarding ones are not enlightened;",
+      "self-righteous ones are not bright.",
+      "Self-praising ones have no merit;",
+      "self-admiring ones do not endure.",
+      "This, in regard to the Way, too, means:",
+      "food in excess and stilted behavior.",
+      "Beings so loathe this;",
+      "therefore those who follow the Way do not linger there."
+    ],
+
+    25: [
+      "There is an indiscernible, complete entity,",
+      "since before Heaven and Earth were born.",
+      "Still, alas,",
+      "empty, alas,",
+      "standing alone, immutable,",
+      "revolving everywhere, moving, yet inexhaustible,",
+      "able, accordingly, to act under Heaven as the primal Mother.",
+      "I do not know its name,",
+      "call it the Way;",
+      "forced to give it a name, call it great.",
+      "Great means passing,",
+      "passing means far-off,",
+      "far-off means to turn over.",
+      "Thus,",
+      "the great Way,",
+      "the great Heaven,",
+      "the great Earth,",
+      "the king also great.",
+      "Within the realm there are great four,",
+      "and the king residing as one therein.",
+      "Men rules himself after Earth,",
+      "Earth rules itself after Heaven,",
+      "Heaven rules itself after the Way,",
+      "the Way rules itself so."
+    ],
+
+    26: [
+      "Heaviness acts as a root for the light,",
+      "stillness acts as restlessness's master.",
+      "Therefore, wise men travel all day, not distancing themselves from their cart's heaviness.",
+      "Although possessing worthy prospects,",
+      "they remain serene,",
+      "transcending them thus.",
+      "How to be a myriad chariots' ruler,",
+      "yet under Heaven with thoughtless restlessness?",
+      "Thoughtlessness leads to the loss of roots,",
+      "restlessness leads to loss of mastery."
+    ],
+
+    27: [
+      "Good wayfarers without tracks.",
+      "Good speakers without blemish and disgrace.",
+      "Good calculators without counting-tablets.",
+      "Good gatekeepers without bars and bolts, yet unable to be opened.",
+      "Good binders without ropes and knots, yet unable to be loosened.",
+      "Therefore, wise men are always good at rescuing people; thus without abandoning people.",
+      "Always good at saving beings;",
+      "thus without abandoning beings.",
+      "This means inherited enlightenment.",
+      "Therefore, wise men instruct the unwise men.",
+      "Unwise men are wise men's challenges.",
+      "Not valuing their teacher,",
+      "not loving their challenge,",
+      "although knowledge, great delusion;",
+      "this is called wishing for subtlety."
+    ],
+
+    28: [
+      "Know your maleness, keep your femaleness,",
+      "becoming a stream under Heaven.",
+      "Becoming a stream under Heaven,",
+      "constant virtue, enduring, returning home to the state of a newborn.",
+      "Know your lightness, keep your darkness,",
+      "becoming a standard under Heaven;",
+      "becoming a standard under Heaven, constant virtue not failing,",
+      "returning home to limitlessness.",
+      "Know your honor, guard from disgrace,"
+    ]
+
+  }
+};
