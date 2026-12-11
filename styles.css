@@ -11,10 +11,10 @@
   --grain-opacity:.045;
   --grain-blend:multiply;
 
-  --fs:19px;
-  --lh:1.95;
+  --fs:20px;
+  --lh:2.0;
 
-  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --serif:"EB Garamond",Georgia,"Times New Roman",serif;
   --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
   --cjk:"Noto Serif SC","Songti SC",serif;
 }
@@ -32,9 +32,9 @@ html[data-theme="dark"]{
   }
 }
 
-html[data-size="s"]{--fs:17px}
-html[data-size="m"]{--fs:19px}
-html[data-size="l"]{--fs:22px}
+html[data-size="s"]{--fs:18px}
+html[data-size="m"]{--fs:20px}
+html[data-size="l"]{--fs:23px}
 html[data-lh="tight"]{--lh:1.7}
 html[data-lh="loose"]{--lh:1.95}
 html[data-lh="looser"]{--lh:2.3}
