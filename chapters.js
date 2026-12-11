@@ -1,10 +1,9 @@
 /* chapters.js — the text
-   A personal translation by the edition's author.
-   Chapters 1–31 complete; 32 partial; 33–81 await translation. */
+   A personal translation by the edition's author. */
 
 window.DDJ = {
 
-  partial: [32],
+  partial: [],
 
   chapters: {
 
@@ -1118,7 +1117,267 @@ window.DDJ = {
   "starts with one foot down.",
   "Those who act, destroy them,",
   "those who grasp, lose them.",
-  "Therefore, wise men,"
+  "Therefore, wise men,",
+  "acting with non-action,",
+  "thus not destroying,",
+  "not grasping, thus not losing.",
+  "People's handling of affairs:",
+  "often until near the end and yet fail them.",
+  "Cautious at the end as like at the beginning,",
+  "without failing affairs then.",
+  "Therefore, wise men,",
+  "wish not to wish,",
+  "do not value goods that are hard to obtain,",
+  "learn not to learn,",
+  "go to places most men passed by,",
+  "assist the myriads of beings naturally and correctly,",
+  "and yet not daring to act."
+],
+
+65: [
+  "The ancient ones practiced well this Way,",
+  "not using it to enlighten people,",
+  "getting them thus to remain simple-hearted.",
+  "People are difficult to govern because of their artifice.",
+  "Therefore,",
+  "using artifice to govern a country is the country's ruin,",
+  "not using artifice to govern a country is the country's blessing.",
+  "Know these two things also as models of obeisance.",
+  "Constantly understanding models of obeisance is called mysterious virtue.",
+  "Mysterious virtue.",
+  "Profound indeed,",
+  "far-reaching indeed.",
+  "Providing beings with return indeed.",
+  "Correctly afterwards then, arriving at a great end."
+],
+
+66: [
+  "Rivers and oceans, how are they able to act as kings of numerous valleys?",
+  "Because they are good at going below them.",
+  "Why they can act as kings of numerous valleys.",
+  "Therefore, wise men wishing to rise above others necessarily use humble speech with them;",
+  "wishing to be ahead of others necessarily put themselves behind them.",
+  "Therefore, wise men are above, yet others are not weighed down,",
+  "are ahead, yet others are not harmed.",
+  "Thus, all under Heaven are gladly developed; yet not weary.",
+  "Because they do not contend why under Heaven nobody can contend with them."
+],
+
+67: [
+  "Under Heaven,",
+  "all call my Way great like no other.",
+  "Indeed, unique and great.",
+  "Because of being like no other,",
+  "if like another, long time it were paltry truly too!",
+  "I have three treasures to hold and protect:",
+  "the first is called sincerity,",
+  "the second is called frugality,",
+  "the third is called not daring to act ill-timely under Heaven.",
+  "Sincerity, and thus able to be brave,",
+  "frugality, and thus able to be generous,",
+  "not daring to act ill-timely under Heaven.",
+  "And thus able to accomplish my talent, enduring, and growing in my work.",
+  "In the present day:",
+  "abandoned sincerity, yet believed brave,",
+  "abandoned frugality, yet believed generous,",
+  "abandoned quietness, and impulsive.",
+  "Deadly indeed.",
+  "This sincerity,",
+  "used in war, victory then follows,",
+  "used for guarding, resoluteness then follows.",
+  "Heaven would rescue those with sincerity, protecting them."
+],
+
+68: [
+  "Virtuous officers are not martial,",
+  "virtuous soldiers are not enraged,",
+  "those virtuous at overcoming the enemy are not engaged,",
+  "those virtuous at employing others act towards them from below.",
+  "This is called noncontentious virtue,",
+  "this is called using people's strength.",
+  "This is called corresponding to Heaven: the ancients' supreme!"
+],
+
+69: [
+  "On using armies, there are words:",
+  "\"I do not dare to act as the master, but as the guest;",
+  "not daring to advance by the smallest measure,",
+  "but moving back by one foot.\"",
+  "This is called:",
+  "to advance without advancing;",
+  "to rebuff without baring arms;",
+  "to repel without fighting;",
+  "to capture without armies.",
+  "Misfortune, none greater than underestimating opponents;",
+  "underestimating opponents, nearly losing my treasures!",
+  "Thus, fighting-warriors facing each other,",
+  "the pitying ones triumphant indeed!"
+],
+
+70: [
+  "My words are very easy to understand, very easy to apply.",
+  "Under Heaven, no-one capable of understanding them;",
+  "no-one capable of applying them.",
+  "My words have a source, my deeds have a lord.",
+  "For only without correct understanding why I am not understood.",
+  "Those who understand me are rare, why I value them.",
+  "Why wise men are plain clothed, with a jewel in their bosom."
+],
+
+71: [
+  "To understand not knowing is superior,",
+  "not to understand knowing is a failing,",
+  "only failing this failing is thus not failing.",
+  "Wise men have no failing:",
+  "because of failing that failing.",
+  "Therefore they have no failing!"
+],
+
+72: [
+  "People not respecting authority;",
+  "then great authority arrives.",
+  "Without loathing be their place to dwell,",
+  "without suppression be their place to live,",
+  "for only not suppressed why no loathing.",
+  "Therefore, wise men, they understand.",
+  "Not standing out. Self-regard, yet without exaltation.",
+  "Thus leaving that and choosing this."
+],
+
+73: [
+  "Courage to dare,",
+  "death follows,",
+  "courage not to dare,",
+  "life follows.",
+  "These two,",
+  "one benefits,",
+  "the other one harms.",
+  "Heaven's that which is disliked:",
+  "who is to know its reasons?",
+  "Why wise men even them find this trying.",
+  "Heaven's Way:",
+  "not arguing, yet skillful in prevailing,",
+  "not speaking, yet skillful in responding,",
+  "not calling, yet naturally coming,",
+  "naturally slow, yet skillful in planning.",
+  "Heaven's net is vast and wide;",
+  "wide-meshed,",
+  "yet impenetrable!"
+],
+
+74: [
+  "People who are not afraid of death,",
+  "how could death be of use to threaten them?",
+  "If often making people fear death,",
+  "and yet those who act abnormally,",
+  "we find and seize and kill them, who is to dare?",
+  "There are ever official executioners to kill them.",
+  "In fact, replacing official executioners to kill those,",
+  "this means replacing the Great Carpenter at carving.",
+  "Truly, replacing the Great Carpenter at carving,",
+  "rare will be those with their hand not harmed indeed."
+],
+
+75: [
+  "The starvation of the people is caused by excessive grain taxes from their rulers.",
+  "This is why they starve.",
+  "People are difficult to govern because of the activities of their rulers.",
+  "This is why they are difficult to govern.",
+  "People take death lightly because of begging and livelihood's stress.",
+  "This is why they take death lightly.",
+  "For only without using life becoming valuable,",
+  "is this able to value life."
+],
+
+76: [
+  "Men's birth is soft and supple;",
+  "their death is hard and firm.",
+  "The myriads of beings', grass' and trees' birth is soft and supple;",
+  "their death, dry and withered.",
+  "Thus, this hard and firm is death's companion,",
+  "this soft and supple, is life's companion.",
+  "Therefore,",
+  "force and strength, then not winning;",
+  "trees hard, breaking follows.",
+  "Hard and heavy dwell below;",
+  "soft and supple dwell above."
+],
+
+77: [
+  "Heaven's Way is like drawing a bow:",
+  "the high is pulled down, the low is raised up.",
+  "What is in excess is decreased, what is lacking is increased.",
+  "Heaven's Way:",
+  "to decrease what is in excess, and to increase what is lacking.",
+  "Men's way then, not so:",
+  "it decreases what is missing,",
+  "in order to receive what there is in abundance.",
+  "Who can possess in abundance as to offer to all under Heaven?",
+  "Only the followers of the Way.",
+  "Therefore, wise men act,",
+  "and yet do not depend on it.",
+  "Achievements completed,",
+  "yet not dwelling,",
+  "they do not wish to appear virtuous."
+],
+
+78: [
+  "Under Heaven, nothing is as soft and supple as water;",
+  "and yet to attack it, nothing hard and firm can overcome it,",
+  "these, thus, with nothing to alter it.",
+  "The softest overcomes the hardest,",
+  "the supplest overcomes the firmest.",
+  "Under Heaven, nobody not knowing it,",
+  "yet nobody following it.",
+  "Therefore, wise men say:",
+  "\"To bear the country's dust,",
+  "this is called the 'Lord of Land and Grain';",
+  "to bear the country's inauspiciousness,",
+  "this is called the 'King of under Heaven'.\"",
+  "True words seem paradoxical."
+],
+
+79: [
+  "Disperse great resentment,",
+  "as necessarily there remaining resentment,",
+  "how could this be used to act well?",
+  "Therefore, wise men hold left for contracts, not claiming from others.",
+  "With virtue, managing contracts,",
+  "without virtue, managing demands.",
+  "The Way of Heaven has no favorites,",
+  "constantly engaging with good men."
+],
+
+80: [
+  "Small countries, few inhabitants;",
+  "letting people have many implements, yet not needing them.",
+  "Letting people take death seriously and also not migrating far.",
+  "Although possessing boats and carriages,",
+  "without reason to ride them.",
+  "Although possessing armor and weapons,",
+  "without reason to deploy them.",
+  "Let people return to knotting cords and use them.",
+  "Be delicious their food,",
+  "fine their clothing,",
+  "peaceful their homes and joyful their customs.",
+  "Neighboring communities facing each other,",
+  "roosters and dogs mutually heard,",
+  "the people reach old age and die,",
+  "yet never visiting each other."
+],
+
+81: [
+  "Truthful words are not pleasant,",
+  "pleasant words are not truthful.",
+  "Good ones do not argue,",
+  "those who argue are not good;",
+  "know those not widely learned,",
+  "widely learned ones do not know.",
+  "Wise men do not hoard,",
+  "since by serving others the more they possess,",
+  "and by giving to others the more is abundant.",
+  "Heaven's Way benefits and does not harm,",
+  "wise men's way serves and does not argue."
 ]
 
   }
